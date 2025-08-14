@@ -2,7 +2,7 @@ import {BrowserRouter,Route,Routes} from'react-router-dom'
 import "bootstrap/dist/css/bootstrap.min.css";
 import './App.css'
 import Header from './components/header';
-import CreatePage from './components/createpage';
+import CreatePage from './components/createPage';
 import EventList from './components/eventList';
 import UpdatePage from './components/editPage';
 
