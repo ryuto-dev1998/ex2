@@ -1,0 +1,26 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+header{
+  background-color: rgb(34, 23, 23);
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+}
+header nav a{
+  text-decoration: none;
+}
+
+h2{
+  text-align: center;
+  margin: 20px 0px;
+}
+.cards{
+  display: flex;
+  gap: 2rem;
+}
